@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>何秒後に雨ふる？</title>
+    <meta
+      name="description"
+      content="現在地または都市名から、次に雨が降るまでの秒数を表示します。"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Rain Countdown</p>
+        <h1>何秒後に雨ふる？</h1>
+        <p class="sub">次に雨が降り始めるまでの目安を秒で表示します</p>
+      </header>
+
+      <section class="panel controls">
+        <label for="cityInput">都市名で検索</label>
+        <div class="input-row">
+          <input id="cityInput" type="text" placeholder="例: Shibuya / Tokyo / Osaka" />
+          <button id="searchBtn" type="button">検索</button>
+        </div>
+        <button id="geoBtn" type="button" class="ghost">現在地を使う</button>
+      </section>
+
+      <section class="panel status">
+        <p id="locationLabel" class="location">場所: 未設定</p>
+        <p id="countdown" class="countdown">-- 秒</p>
+        <p id="targetTime" class="target">予報読み込み待ち</p>
+        <p id="message" class="message">都市名を入力するか、現在地ボタンを押してください。</p>
+      </section>
+
+      <footer>
+        <small>
+          データ提供: Open-Meteo Forecast API / Geocoding API（無料）
+        </small>
+      </footer>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
